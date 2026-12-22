@@ -1,0 +1,9 @@
+[package]
+name = "snowfake"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+png = "0.18.1"
+rayon = "1.12.0"
